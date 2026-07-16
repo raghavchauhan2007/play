@@ -16,6 +16,8 @@
   "dependencies": {
     "@types/express": "^5.0.6",
     "bson": "7.2.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
     "express": "^5.2.1",
     "mongoose": "7"
   }
