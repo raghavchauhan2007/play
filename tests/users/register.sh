@@ -1,6 +1,6 @@
 #!/bin/bash
 
-. ./.env.test
+. .env.test
 
 # -H "Content-Type: application/json" \
 # -d "${DATA}" \
@@ -8,10 +8,10 @@
 curl -Ss -X POST "${URL}"/users/register \
      -w "\n%{stderr}HTTP Status Code: %{http_code}\nTotal Time: %{time_total}s\n\n" \
      -F "fullname=Raghav Chauhan" \
-     -F "email=raghav@chauhan.com" \
-     -F "password=raghavvv" \
-     -F "username=rc" \
-     -F "avatar=@./avatar.png" \
+     -F "email=raghav@gmail.com" \
+     -F "password=shreenaa" \
+     -F "username=raghav" \
+     -F "avatar=@users/avatar.png" \
      -o .tmp_response
 
 jq '.' .tmp_response 2>/dev/null || bat .tmp_response
